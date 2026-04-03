@@ -7,8 +7,8 @@ public class POSAppMain {
 	public static void main(String[] args) {
 		InventoryManager manager = new InventoryManager();
 
-        Electronics laptop = new Electronics(101, "Laptop", 50000, 5, 24, 18);
-        Grocery rice = new Grocery(201, "Rice", 60, 50, "2025-12-01", "kg");
+        Electronics laptop = new Electronics(101, "Laptop", 60000, 5, 24, 18);
+        Grocery rice = new Grocery(201, "wheat", 60, 50, "2025-12-01", "kg");
 
         manager.addProduct(laptop);
         manager.addProduct(rice);
